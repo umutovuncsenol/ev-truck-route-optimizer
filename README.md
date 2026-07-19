@@ -1,4 +1,4 @@
-# RouteMAs — Electric Truck Logistics Optimizer
+# EV Truck Route Optimizer
 
 A self-contained Java simulation that plans and optimizes delivery routes for a fleet of **electric trucks** on a linear road model. It accounts for battery capacity, energy consumption, cargo weight, per-segment traffic, and on-route charging stations, then searches for the fleet configuration that minimizes a weighted mix of energy, time, and carbon.
 
@@ -47,7 +47,7 @@ The program prints, in Turkish:
 ## Project structure
 
 ```
-RouteMAs/
+ev-truck-route-optimizer/
 ├── RealisticLogisticsSystem.java   # simulation + optimizer + reporting
 └── index.html                      # linear route map visualization
 ```
