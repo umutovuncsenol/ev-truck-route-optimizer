@@ -1,0 +1,15 @@
+# Compiled Java
+*.class
+
+# Build output
+out/
+bin/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
